@@ -1,0 +1,48 @@
+{
+    "teema": "Talven taikaa",
+    "ajankohta": {
+        "paiva": "2026-12-18",
+        "viikonpaiva": "perjantai",
+        "alkamisaika": "18:00"
+    },
+    "tila": {
+        "nimi": "Juhlasali",
+        "osoite": "Esimerkkikatu 10, Helsinki",
+        "kapasiteetti": 30
+    },
+    "osallistujat": {
+        "lukumaara": 5,
+        "nimet": [
+            {
+                "etunimi": "Anna",
+                "sukunimi": "Virtanen",
+                "erikoisruokavalio": "Kasvisruoka",
+                "osallistuu": true
+            },
+            {
+                "etunimi": "Matti",
+                "sukunimi": "Meikäläinen",
+                "erikoisruokavalio": "Ei erityisruokavaliota",
+                "osallistuu": true
+            },
+            {
+                "etunimi": "Liisa",
+                "sukunimi": "Korhonen",
+                "erikoisruokavalio": "Gluteeniton",
+                "osallistuu": true
+            },
+            {
+                "etunimi": "Pekka",
+                "sukunimi": "Virtanen",
+                "erikoisruokavalio": "Laktoositon",
+                "osallistuu": true
+            },
+            {
+                "etunimi": "Sari",
+                "sukunimi": "Laine",
+                "erikoisruokavalio": "Ei erityisruokavaliota",
+                "osallistuu": true
+            }
+        ]
+    }
+}
