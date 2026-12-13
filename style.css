@@ -72,7 +72,7 @@ nav {
     display: flex;
     justify-content: center;
     padding: 1rem;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     font-family: Georgia, 'Times New Roman', Times, serif;
     background-color: var(--bg);
 }
