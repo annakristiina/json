@@ -1,0 +1,34 @@
+{"otsikko":"JSON-datan käsittelyä",
+ "kuvaus":"Tällä sivustolle haetaan JSON-muotoista dataa",
+ "kuva":"https://jaakkola.github.io/json/javascript_illustration.svg",
+ "opintojakso":{
+			"nimi":"Verkkosivustotekniikat",
+			"tunnus":"DIG021AS2A",
+			"opintopisteet":5
+               },
+"sisalto":[
+
+		"vibe-koodaus", 
+		"html", 
+		"css", 
+		"javascript", 
+        "json"     
+               ],
+	"tekniikat":[
+			{"aihe":"vibe-koodaus",
+                  "linkki":"https://vibekoodaus.fi/blogi/pikaopas-promptaamiseen"
+	                }, 
+			{"aihe":"html-tutoriaali",
+                  "linkki":"https://www.w3schools.com/html/default.asp"
+	                }, 
+			{"aihe":"css-tutoriaali",
+                  "linkki":"https://www.w3schools.com/css/default.asp"
+	                },
+            {"aihe":"javascript",
+                  "linkki":"https://www.w3schools.com/js/default.asp"
+                    },
+            {"aihe":"JSON",
+                  "linkki":"https://www.json.org/json-en.html"
+	               }
+	 	     ]
+       }
