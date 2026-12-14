@@ -1,4 +1,4 @@
-/* Etusivun värit ja perusulkoasu. */
+/* Etusivun värit ja perusulkoasu */
 :root {
   color-scheme: light;
   --bg: #FBF7F5; 
@@ -226,13 +226,7 @@ nav .nav-link:focus-visible {
 
 /* Liikennekamera */
 .liikennekamera h1 {
-  text-align: center;
   margin-top: 100px;
-}
-
-.liikennekamera p {
-  text-align: center;
-  padding: 20px;
 }
 
 #kamerakuvat .card {
