@@ -162,43 +162,58 @@ nav .nav-link:focus-visible {
 
 /* Säätietojen asettelu */
 .saa-sivu {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-height: 75vh;
-  padding: 40px 20px;
-  text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 75vh;
+    padding: 40px 20px;
+    text-align: center;
 }
 
 /* Pääotsikko */
 .saa-sivu h1 {
-  font-size: clamp(2rem, 3vw, 2rem);
-  margin-top: 60px;
-  margin-bottom: 30px;
+    font-size: clamp(2rem, 3vw, 2.5rem);
+    margin-top: 60px;
+    margin-bottom: 20px;
 }
 
 /* Lämpötila */
 #lampotila {
-  font-size: 3.5rem;
-  font-weight: bold;
-  margin-bottom: 25px;
-  color: #036F3E;
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #036F3E;
+}
+
+/* Säätietojen kortti */
+.saatiedot {
+    width: 100%;
+    max-width: 450px;
+    background-color: #f8f9fa;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
 /* Säätietojen tekstirivit */
-.saatiedot {
-  width: 100%;
-  max-width: 450px;
+.saatiedot p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 0;
+    margin: 0;
+    border-bottom: 1px solid #ddd;
 }
 
-.saatiedot p {
-  padding: 12px;
-  margin: 0;
+/* Poistetaan viimeisen rivin alareuna */
+.saatiedot p:last-child {
+    border-bottom: none;
 }
 
 #info {
-  text-align: center;
+    text-align: center;
 }
 
 /* Malmitalon tapahtumat */
