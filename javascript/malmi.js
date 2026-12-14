@@ -1,49 +1,57 @@
-function kerro(data) {
+function kerro(obj) {
+
+    console.log("Rajapinnan vastaus:", obj);
+
     let tiedot = "";
 
-    // Tarkistetaan löytyykö tapahtumia
-    if (data.results.length === 0) {
+    // Tarkistetaan löytyikö tapahtumia
+    if (!obj.data || obj.data.length === 0) {
 
-        document.getElementById("tapahtumat").innerHTML = "<p>Malmitalosta ei löytynyt tulevia tapahtumia.</p>";
+        document.getElementById("tapahtumat").innerHTML =
+            "<p>Malmitalosta ei löytynyt tulevia tapahtumia.</p>";
 
         return;
     }
 
     // Käydään tapahtumat läpi
-    for (let i = 0; i < data.results.length; i++) {
+    for (let i = 0; i < obj.data.length; i++) {
 
-        let tapahtuma = data.results[i];
+        let tapahtuma = obj.data[i];
 
-        // Haetaan tapahtuman nimi ja kuvaus
+        // Tapahtuman nimi
         let nimi = tapahtuma.name.fi;
+
+        // Tapahtuman kuvaus
         let kuvaus = "";
 
-        if (tapahtuma.short_description && tapahtuma.short_description.fi) {
+        if (tapahtuma.short_description &&
+            tapahtuma.short_description.fi) {
+
             kuvaus = tapahtuma.short_description.fi;
         }
 
-        // Haetaan tapahtumapaikka
-        let paikka = "Malmitalo";
-
-        if (tapahtuma.location && tapahtuma.location.name && tapahtuma.location.name.fi) {
-            paikka = tapahtuma.location.name.fi;
-        }
-
-        // Muotoillaan tapahtuman päivämäärä
+        // Tapahtuman alkamisaika
         let paiva = new Date(tapahtuma.start_time);
+
         let aika = paiva.toLocaleString("fi-FI");
 
-        // Tulostetaan tapahtuman tiedot
+        // Tulostetaan tapahtuma
         tiedot += "<div class='tapahtuma'>";
+
         tiedot += "<h2>" + nimi + "</h2>";
+
         tiedot += "<p>" + kuvaus + "</p>";
-        tiedot += "<p>" + paikka + "</p>";
+
+        tiedot += "<p>Malmitalo, Malmimäki</p>";
+
         tiedot += "<p>" + aika + "</p>";
+
         tiedot += "</div>";
+
     }
 
-    // Tulostetaan tapahtumat sivulle
     document.getElementById("tapahtumat").innerHTML = tiedot;
+
 }
 
 // Virhetilanteen käsittely

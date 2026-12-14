@@ -200,3 +200,26 @@ nav .nav-link:focus-visible {
 #info {
   text-align: center;
 }
+
+/* Malmitalon tapahtumat */
+.tapahtumat-sivu {
+    max-width: 900px;
+    margin: 120px auto 40px;
+    padding: 20px;
+}
+
+.tapahtuma {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.tapahtuma h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.tapahtuma p {
+    margin-bottom: 10px;
+}
