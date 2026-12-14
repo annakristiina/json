@@ -46,10 +46,18 @@ async function haeJunat() {
 
                 // Muutetaan päivämäärä ja kellonaika luettavaan muotoon
                 let pvm1 = lahto;
-                let aika1 = pvm1.substr(0, 10) + " kello: " + pvm1.substr(11, 5);
+                let aika1 = new Date(pvm1).toLocaleString("fi-FI", {
+                    timeZone: "Europe/Helsinki",
+                    dateStyle: "short",
+                    timeStyle: "short"
+                });
 
                 let pvm2 = saapuminen;
-                let aika2 = pvm2.substr(0, 10) + " kello: " + pvm2.substr(11, 5);
+                let aika2 = new Date(pvm1).toLocaleString("fi-FI", {
+                    timeZone: "Europe/Helsinki",
+                    dateStyle: "short",
+                    timeStyle: "short"
+                });
 
                 tulostus.innerHTML += `
                     <div class="juna">

@@ -246,3 +246,24 @@ nav .nav-link:focus-visible {
     height: auto;
     object-fit: cover;
 }
+
+/* Junat */
+#junat {
+    background-color: white;
+    padding: 1.5rem;
+}
+
+.juna {
+    border-bottom: 2px solid #ddd;
+    padding: 1rem;
+}
+
+.juna h3 {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.juna p {
+    margin-bottom: 1rem;
+}
