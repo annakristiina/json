@@ -223,3 +223,26 @@ nav .nav-link:focus-visible {
 .tapahtuma p {
     margin-bottom: 10px;
 }
+
+/* Liikennekamera */
+.liikennekamera h1 {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.liikennekamera p {
+  text-align: center;
+  padding: 20px;
+}
+
+#kamerakuvat .card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#kamerakuvat img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
