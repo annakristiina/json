@@ -110,3 +110,39 @@ nav .nav-link:focus-visible {
     height: auto;
 }
 
+/* Säätietojen asettelu */
+.saa-sivu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 75vh;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Pääotsikko */
+.saa-sivu h1 {
+  font-size: clamp(2rem, 3vw, 2rem);
+  margin-top: 60px;
+  margin-bottom: 30px;
+}
+
+/* Lämpötila */
+#lampotila {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #036F3E;
+}
+
+/* Säätietojen tekstirivit */
+.saatiedot {
+  width: 100%;
+  max-width: 450px;
+}
+
+.saatiedot p {
+  padding: 12px;
+  margin: 0;
+}
