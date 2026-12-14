@@ -23,7 +23,7 @@
             tiedot += "<p>Osallistujia yhteensä: " + obj.osallistujat.lukumaara + "</p>";
             
             // Osallistujien nimet ja tiedot //
-            tiedot += "<ul>";
+            tiedot += '<ul class="osallistujat">';
 
             for (let i = 0; i < obj. osallistujat.nimet.length; i++) {
                 tiedot += "<li>";
@@ -36,14 +36,14 @@
             tiedot += "</ul>";
 
             // Tulostetaan tiedot sivulle //
-            document.getElementById("json-sisalto").innerHTML = tiedot;
+            document.getElementById("pikkujoulu-sisalto").innerHTML = tiedot;
         }
 
         // Virhetilanteen käsittely //
         function naytaVirhe(error) {
             console.error(error);
 
-            document.getElementById("json-sisalto").innerHTML = "<p>Pikkujoulujen tietoja ei voitu ladata.</p>";
+            document.getElementById("pikkujoulu-sisalto").innerHTML = "<p>Pikkujoulujen tietoja ei voitu ladata.</p>";
         }
 
         // Haetaan json-tiedosto //

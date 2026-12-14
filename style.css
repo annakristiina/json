@@ -160,6 +160,19 @@ nav .nav-link:focus-visible {
     height: auto;
 }
 
+#pikkujoulu-sisalto {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 2rem;
+}
+
+.osallistujat {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
 /* Säätietojen asettelu */
 .saa-sivu {
     display: flex;
