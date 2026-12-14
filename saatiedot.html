@@ -15,34 +15,42 @@
     <div class="header-inner">
 
         <!-- Hampurilaisvalikko -->
-        <nav class="navbar navbar-expand-sm">
-                <button aria-label="hampurilaisvalikko" class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#collapsibleNavbar">
-            <span class=navbar-toggler-icon></span>
-                </button>
-                <div class="collapse navbar-collapse" id="collapsibleNavbar">
-                    <ul class="navbar-nav">
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html">T1: Verkkosivustotekniikat</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="pikkujoulu.html">T2: Pikkujoulu</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="saatiedot.html">T3: Sää Helsingissä</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="malmitalo">T4: Malmitalo</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="liikennekamera.html">T5: Liikennekamerakuva</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="junat.html">T6: Junat</a>
-                        </li>
-                    </ul>
-                </div>
-        </nav>
+<nav class="navbar navbar-expand-sm">
+    <button aria-label="Avaa valikko" class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+
+        <button type="button" class="close-menu"
+            onclick="document.getElementById('collapsibleNavbar').classList.remove('show')"
+            aria-label="Sulje valikko">
+            &times;
+        </button>
+
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">T1: Verkkosivustotekniikat</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="pikkujoulu.html">T2: Pikkujoulu</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="saatiedot.html">T3: Sää Helsingissä</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="malmitalo">T4: Malmitalo</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="liikennekamera.html">T5: Liikennekamerakuva</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="junat.html">T6: Junat</a>
+            </li>
+        </ul>
+    </div>
+</nav>
     </div>
   </header>
 
